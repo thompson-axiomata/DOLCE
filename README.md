@@ -1,6 +1,8 @@
 ## DOLCE · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#dolce-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/dolce/) · [Publisher resource](https://www.loa.istc.cnr.it/index.php/dolce/)
+[Explore DOLCE in OWL in WebVOWL](https://webvowl.thompsonaxiomata.com/#dolce-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#dolce-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/dolce/) · [Publisher resource](https://www.loa.istc.cnr.it/index.php/dolce/)
+
+Basic 3.5 · n-ary 4.5 · epistemic 0.7 · Laboratory for Applied Ontology. DOLCEbasic, DOLCEnaryRel and DOLCEepistemic combined through their imports. Excludes experimental tweaks. [Publisher source](https://raw.githubusercontent.com/appliedontolab/DOLCE/main/OWL/DOLCEbasic-3.5.owl)
 
 A descriptive foundation concerned with the categories behind language and human cognition.
 
