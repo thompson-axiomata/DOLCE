@@ -4,6 +4,16 @@
 
 Basic 3.5 · n-ary 4.5 · epistemic 0.7 · Laboratory for Applied Ontology. DOLCEbasic, DOLCEnaryRel and DOLCEepistemic combined through their imports. Excludes experimental tweaks. [Publisher source](https://raw.githubusercontent.com/appliedontolab/DOLCE/main/OWL/DOLCEbasic-3.5.owl)
 
+<p align="center"><a href="https://thompson-axiomata.github.io/DOLCE/"><img src="https://raw.githubusercontent.com/thompson-axiomata/DOLCE/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of DOLCE, vocabulary"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/DOLCE/) · 72 classes, 55 properties |
+| **Persistent IRI** | <https://w3id.org/DOLCE/OWL/DOLCEbasic> ([W3ID](https://w3id.org/)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/dolce> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/dolce/> |
+| **License** | [CC BY 4.0](https://github.com/appliedontolab/DOLCE/blob/main/LICENSE) |
+
 A descriptive foundation concerned with the categories behind language and human cognition.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [appliedontolab/DOLCE](https://github.com/appliedontolab/DOLCE) at [`cca21e82b3`](https://github.com/appliedontolab/DOLCE/commit/cca21e82b38fe6956e9619516dad92116782a4a2). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/DOLCE/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=DOLCE">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=DOLCE">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=DOLCE">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=DOLCE">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=DOLCE">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=DOLCE">Book a call</a></p>
 
 ---
 
