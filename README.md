@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [appliedontolab/DOLCE](https://github.com/appliedontolab/DOLCE) at [`cca21e82b3`](https://github.com/appliedontolab/DOLCE/commit/cca21e82b38fe6956e9619516dad92116782a4a2). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [appliedontolab/DOLCE](https://github.com/appliedontolab/DOLCE) at [`cca21e82b3`](https://github.com/appliedontolab/DOLCE/commit/cca21e82b38fe6956e9619516dad92116782a4a2). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
