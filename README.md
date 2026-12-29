@@ -1,8 +1,12 @@
-## DOLCE · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> DOLCE · Independent study guide
 
 [Explore DOLCE in OWL in WebVOWL](https://webvowl.thompsonaxiomata.com/#dolce-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#dolce-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/dolce/) · [Publisher resource](https://www.loa.istc.cnr.it/index.php/dolce/)
 
 Basic 3.5 · n-ary 4.5 · epistemic 0.7 · Laboratory for Applied Ontology. DOLCEbasic, DOLCEnaryRel and DOLCEepistemic combined through their imports. Excludes experimental tweaks. [Publisher source](https://raw.githubusercontent.com/appliedontolab/DOLCE/main/OWL/DOLCEbasic-3.5.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="DOLCE architecture: endurants, perdurants, qualities, regions"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/DOLCE/"><img src="https://raw.githubusercontent.com/thompson-axiomata/DOLCE/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of DOLCE, vocabulary"></a></p>
 
