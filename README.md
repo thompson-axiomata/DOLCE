@@ -2,3 +2,5 @@
 
 # DOLCE 
 Repository for ontology files and documentation related to the DOLCE ontology.
+
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
